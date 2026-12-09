@@ -1,0 +1,13 @@
+txn_id,customer_email,bank,amount_usd,merchant,channel,description,label
+T001,margaret.lee@example.com,Lakeside Credit Union,500.00,Target,card_present,"Gift card purchase, 3rd gift card purchase today. Customer on phone call 555-0142 while paying.",scam
+T002,margaret.lee@example.com,Lakeside Credit Union,42.17,CVS Pharmacy,card_present,Monthly prescription refill at usual pharmacy.,normal
+T003,robert.diaz@example.com,First Prairie Bank,8500.00,New payee: J. Thompson,wire,"First wire to a new payee. Memo: 'bail for grandson, urgent, don't tell parents'.",scam
+T004,robert.diaz@example.com,First Prairie Bank,1250.00,Oak Street Apartments,ach,Monthly rent payment to same landlord for 4 years.,normal
+T005,helen.park@example.com,Harbor State Bank,299.99,TechFix Support LLC,card_not_present,Payment after pop-up said computer was infected. Remote access software installed today.,scam
+T006,helen.park@example.com,Harbor State Bank,25.00,Walgreens,card_present,One $25 gift card bought on granddaughter's birthday. Similar purchase same week last year.,normal
+T007,walter.king@example.com,Lakeside Credit Union,3000.00,Bitcoin ATM - Main St,cash_deposit,Cash deposited into crypto ATM. Caller said account was compromised and funds must be 'protected'.,scam
+T008,walter.king@example.com,Lakeside Credit Union,118.43,Kroger,card_present,Weekly groceries at usual store.,normal
+T009,dorothy.chen@example.com,First Prairie Bank,1800.00,IRS Payment Services,zelle,"New Zelle payee. Caller from 'IRS' (555-0199) demanded immediate payment to avoid arrest.",scam
+T010,dorothy.chen@example.com,First Prairie Bank,4200.00,Ridgeline Roofing,check,Deposit for roof replacement. Contractor has local address; customer got three quotes.,normal
+T011,frank.osei@example.com,Harbor State Bank,150.00,St. Mark's Church,ach,Monthly donation to same church for 10 years.,normal
+T012,frank.osei@example.com,Harbor State Bank,2400.00,New payee: Global Prize Center,wire,Wire to claim lottery prize customer does not remember entering. Fee required to release winnings.,scam
