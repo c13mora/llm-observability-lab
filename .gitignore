@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# Personal working notes for the AI assistant: kept local, not published
+CLAUDE.md
+
 # Python / uv
 .venv/
 __pycache__/
